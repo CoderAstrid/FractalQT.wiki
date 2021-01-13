@@ -1,9 +1,17 @@
 Welcome to the FractalQT wiki!
 
-http://marvinproject.sourceforge.net/en/plugins/iteratedFunctionSystem.html
+# Videos
+* https://www.ted.com/talks/benoit_mandelbrot_fractals_and_the_art_of_roughness/transcript#t-951199
 
+# Sample codes
+* http://marvinproject.sourceforge.net/en/plugins/iteratedFunctionSystem.html
+* http://rosettacode.org/wiki/Mandelbrot_set
 
-Julia set java code
+# The Fractal Flame Algorithm, pdf, 2008
+* https://flam3.com/flame_draves.pdf
+
+# Example code sets
+## Julia set java code
 
 ```
 
@@ -55,7 +63,7 @@ public class c13_julia extends java.applet.Applet {
 
 ```
 
-koch curve java code
+## koch curve java code
 
 ```
 import java.awt.*;
