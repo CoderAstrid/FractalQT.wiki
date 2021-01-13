@@ -1,7 +1,8 @@
 Welcome to the FractalQT wiki!
 
-# Videos
+# Articles
 * https://www.ted.com/talks/benoit_mandelbrot_fractals_and_the_art_of_roughness/transcript#t-951199
+* https://awesomeopensource.com/project/crapp/geomandel
 
 # Sample codes
 * http://marvinproject.sourceforge.net/en/plugins/iteratedFunctionSystem.html
